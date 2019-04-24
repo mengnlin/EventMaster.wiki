@@ -1,4 +1,4 @@
-# EventMaster wiki
+# Welcome to EventMaster wiki
 
 * [Schema](https://github.com/mengnlin/EventMaster/wiki/Schema)
 
