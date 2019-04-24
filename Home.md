@@ -1,4 +1,4 @@
-#EventMaster wiki
+# EventMaster wiki
 
 ## users 
 
@@ -24,4 +24,22 @@
 | `image url`   | string    | not null                       |
 | `author_id`   | integer   | nut null, indexed, foreign key |
 | `created_at`  | datetime  | not null                       |
+| `updated_at`  | datetime  | not null                       
+
+* `author_id` references `users`
+* index on `author_id`
+
+## favorites
+
+| column name | date type | details                        |
+|-------------|-----------|--------------------------------|
+| `id`          | integer   | not null, primary key          |
+| `user_id`     | integer   | not null, indexed, foreign key |
+| `event_id`    | integer   | not null, indexed, foreign key |
+| `create_at`   | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
+
+* `user_id` references `users`
+* `event_id` references `events`
+* index on [:event_id, :user_id], unique: true
+* index on :user_id, unique: true
