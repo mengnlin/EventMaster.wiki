@@ -1,6 +1,6 @@
 ```javascript
 {
- Entities: {
+  Entities: {
     Users: {
       2: {
         id: 2,
@@ -38,18 +38,17 @@
         author_Id: 2
       }
     },
-    Favorite_events: {
+
+    Collections: {
       10: {
-        liker_Id: 11,
-        event_Id: 1
+        Id: 2,
+        colletionName: "spring in NYC",
+        event_Id: [1, 2]
       },
       11: {
-        liker_Id: 25,
-        event_Id: 1
-      },
-      12: {
-        liker_Id: 25,
-        event_Id: 3
+        Id: 3,
+        colletionName: "summer in NYC",
+        event_id: []
       }
     },
     UI: {
@@ -62,4 +61,5 @@
     Session: { currentUserId: 2 }
   }
 };
+
 ```
