@@ -53,15 +53,16 @@
 * index on [:event_id, :user_id], unique: true
 * index on :user_id, unique: true
 
+## Tickets
 | Column name | Data Type | Details                      |
 |-------------|-----------|------------------------------|
-| type        | string    | not null                     |
-| price       | integer   | not null                     |
-| quantity    | integer   | not null                     |
-| event_id    | integer   | not null,foreign key         |
-| user_id     | integer   |foreign key                   |
-| create_at   | datetime  | not null                     |
-| updated_at  | datetime  | not null                     |
+| `type`        | string    | not null                     |
+| `price`      | integer   | not null                     |
+| `quantity`    | integer   | not null                     |
+| `event_id`    | integer   | not null,foreign key         |
+| `user_id`     | integer   |foreign key                   |
+| `create_at` | datetime  | not null                     |
+| `updated_at`  | datetime  | not null                     |
 
 * `user_id` references `users`
 * `event_id` references `events`
