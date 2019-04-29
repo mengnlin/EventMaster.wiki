@@ -26,8 +26,8 @@ The following routes, defined in `App`, will render components between `NavBar` 
    * `EventShow`
 * `/events/:eventId/edit`
    * `EventForm`
-* `/users/:user_id/components/new`
+* `/users/:user_id/collection/new`
    * `CollectionComponentForm`
-* `/users/:user_id/components`
+* `/users/:user_id/collection`
    * `CollectionComponents` 
    * `CollectionCompentsItem`
