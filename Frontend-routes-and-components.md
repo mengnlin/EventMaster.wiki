@@ -14,9 +14,9 @@ The following routes, defined in `App`, will render components between `NavBar` 
 * `/signup`
     * `SessionForm`
 * `/events`
-    * `EventIndex`
+    * `eventIndex`
         * `EventIndexItem(tags)`
-* `/users/:user_id`
+* `/users/:userId`
     * `ProfileComponent`
     * `EventIndex`
         * `EventIndexItem`
@@ -26,8 +26,8 @@ The following routes, defined in `App`, will render components between `NavBar` 
    * `EventShow`
 * `/events/:eventId/edit`
    * `EventForm`
-* `/users/:user_id/collection/new`
+* `/users/:userId/collection/new`
    * `CollectionComponentForm`
-* `/users/:user_id/collection`
+* `/users/:userId/collection`
    * `CollectionComponents` 
    * `CollectionCompentsItem`
