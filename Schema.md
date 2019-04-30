@@ -74,6 +74,7 @@
 | `price`      | integer   | not null                     |
 | `quantity`    | integer   | not null                     |
 | `event_id`    | integer   | not null,foreign key         |
+|`user_id`      | integer    |not null,foreign key        |
 | `create_at` | datetime  | not null                     |
 | `updated_at`  | datetime  | not null                     |
 
