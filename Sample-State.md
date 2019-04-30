@@ -1,6 +1,6 @@
 ```javascript
 {
-  Entities: {
+  entities: {
     Users: {
       2: {
         id: 2,
@@ -23,6 +23,7 @@
         id: 1,
         title: "bluebirds like blueberries",
         description: "today is a great day",
+        collectionId: 3,
         author_Id: 2
       },
       2: {
