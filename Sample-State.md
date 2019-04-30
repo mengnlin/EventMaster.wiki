@@ -5,6 +5,7 @@
       2: {
         id: 2,
         username: "mena",
+        email:'mena@mena.com',
         hostEvents: [1, 3],
         imgUrl:
           "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
@@ -12,6 +13,7 @@
       3: {
         id: 3,
         username: "EO",
+        email:'mena@mena.com',
         hostEvents: [2],
         imgUrl:
           "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
