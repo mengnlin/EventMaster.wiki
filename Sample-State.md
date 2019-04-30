@@ -1,67 +1,48 @@
 ```javascript
 {
   entities: {
-    Users: {
+    users: {
       2: {
         id: 2,
         username: "mena",
         email:'mena@mena.com',
         hostEvents: [1, 3],
+        collections:[1,2],
         imgUrl:
           "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
       },
-      3: {
-        id: 3,
-        username: "EO",
-        email:'mena@mena.com',
-        hostEvents: [2],
-        imgUrl:
-          "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
-      }
     },
 
-    Events: {
+    events: {
       1: {
         id: 1,
         title: "bluebirds like blueberries",
         description: "today is a great day",
-        collectionId: 3,
+        date:'03/10/2019',
+        time:'3:20',
+        location:'33 park ave',
+        price:22,
         authorId: 2
       },
-      2: {
-        id: 2,
-        title: "I also like blueberries",
-        description: "today is another great day",
-        authorId: 3
-      },
-      3: {
-        id: 3,
-        title: "who does not like blueberries?",
-        description: "today is one more great day",
-        authorId: 2
-      }
     },
 
-    Collections: {
+    collections: {
       10: {
-        Id: 2,
+        id: 2,
         colletionName: "spring in NYC",
-        eventId: [1, 2]
+        eventId: [1, 2],
+        imgUrl:
+          "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
       },
-      11: {
-        Id: 3,
-        colletionName: "summer in NYC",
-        eventid: []
-      }
     },
-    UI: {
+    ui: {
       loading: true / false
     },
-    Errors: {
+    errors: {
       login: ["Incorrect username/password combination"],
       event_form: ["Event title cannot be blank"]
     },
-    Session: { currentUserId: 2 }
+    session: { currentUserId: 2 }
   }
 };
 
