@@ -61,6 +61,12 @@
 * `event_id` references `events`
 * index on [:event_id], unique: true
 
+## Tags 
+| Column name | Data Type | Details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null                       |
+| event_id    | integer   | not null, indexed, foreign key |
+
 ## Tickets
 | Column name | Data Type | Details                      |
 |-------------|-----------|------------------------------|
