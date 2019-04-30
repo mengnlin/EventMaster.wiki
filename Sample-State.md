@@ -26,19 +26,19 @@
         title: "bluebirds like blueberries",
         description: "today is a great day",
         collectionId: 3,
-        author_Id: 2
+        authorId: 2
       },
       2: {
         id: 2,
         title: "I also like blueberries",
         description: "today is another great day",
-        author_Id: 3
+        authorId: 3
       },
       3: {
         id: 3,
         title: "who does not like blueberries?",
         description: "today is one more great day",
-        author_Id: 2
+        authorId: 2
       }
     },
 
@@ -46,12 +46,12 @@
       10: {
         Id: 2,
         colletionName: "spring in NYC",
-        event_Id: [1, 2]
+        eventId: [1, 2]
       },
       11: {
         Id: 3,
         colletionName: "summer in NYC",
-        event_id: []
+        eventid: []
       }
     },
     UI: {
