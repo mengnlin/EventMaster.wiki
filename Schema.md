@@ -57,6 +57,10 @@
 | `event_id`    | integer   | not null, indexed, foreign key |
 | `user_id`     | integer   | foreign key                    |
 
+* `user_id` references `users`
+* `event_id` references `events`
+* index on [:event_id], unique: true
+
 ## Tickets
 | Column name | Data Type | Details                      |
 |-------------|-----------|------------------------------|
