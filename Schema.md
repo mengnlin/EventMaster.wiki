@@ -25,7 +25,7 @@
 | `type`        |string     |not null                        |
 | `description` | text      | not null                       |
 |`location`     |string     | not null                       |
-|`date_and_time |date       |not null                        |
+|`date_and_time` |date       |not null                        |
 | `tag`         |string     |                                |
 |`follower_id`  |integer    | foreign key                    |
 | `image url`   | string    | not null                       |
