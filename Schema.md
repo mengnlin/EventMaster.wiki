@@ -64,8 +64,8 @@
 ## Tags 
 | Column name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
-| id          | integer   | not null                       |
-| event_id    | integer   | not null, indexed, foreign key |
+| `id`          | integer   | not null                       |
+| `event_id`    | integer   | not null, indexed, foreign key |
 
 ## Tickets
 | Column name | Data Type | Details                      |
