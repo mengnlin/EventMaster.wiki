@@ -23,6 +23,10 @@
 * `GET /api/events/:event_id/tickets` -return ticket information
 
 * `POST /api/events/:event_id/tickets` - creates tickets
+
+### purchasedTickets
+
+* `Post /api/users/:user_id/puchased_tickets`  --return all tickets under current user 
 ### collections 
 * `GET /api/users/:user_id/colletions` - returns current user collections (filtered by data/params)
 
