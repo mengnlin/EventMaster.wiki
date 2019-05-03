@@ -29,10 +29,8 @@
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       
 
-* `author_id` references `users`
-* `follower_id` references `users`
-* `collection_id` references `collections`
-* index on `author_id`
+* `organizer_id` references `users`
+* index on `organizer_id`
 
 ## collections
 
