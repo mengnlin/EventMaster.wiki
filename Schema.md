@@ -21,7 +21,7 @@
 |---------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
 | `title`       | string    | not null                       |
-| `type`        |string     |not null                        |
+| `category`        |string     |not null                        |
 | `description` | text      | not null                       |
 |`collection_id`|integer    |foreign key                     |
 |`location`     |string     | not null                       |
