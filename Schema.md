@@ -21,12 +21,11 @@
 |---------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
 | `title`       | string    | not null                       |
-| `category`        |string     |not null                        |
+| `category_id` |integer     |not null                        |
 | `description` | text      | not null                       |
-|`collection_id`|integer    |foreign key                     |
 |`location`     |string     | not null                       |
 |`date_and_time` |date       |not null                        |
-| `author_id`   | integer   | nut null, indexed, foreign key |
+| `organizer_id` | integer   | nut null, indexed, foreign key |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       
 
