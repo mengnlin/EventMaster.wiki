@@ -1,6 +1,6 @@
 # EventMaster wiki
 
-## users 
+## `users`
 
 | Column Name     | Data Type | Details                  |
 |-----------------|-----------|--------------------------|
@@ -15,7 +15,7 @@
 * index on `username`, unique: true
 * index on `session_token`, unique: true
 
-## events 
+## `events` 
 
 | column name   | date type | details                        |
 |---------------|-----------|--------------------------------|
@@ -32,7 +32,7 @@
 * `organizer_id` references `users`
 * index on `organizer_id`
 
-## collections
+## `collections`
 
 | column name | date type | details                        |
 |-------------|-----------|--------------------------------|
@@ -47,7 +47,7 @@
 * index on [:event_id, :user_id], unique: true
 * index on :user_id, unique: true
 
-## Follower
+## `follower`
 
 | Column name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
@@ -58,13 +58,13 @@
 * `event_id` references `events`
 * index on [:event_id], unique: true
 
-## Tags 
+## `tags`
 | Column name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
 | `id`          | integer   | not null                       |
 | `event_id`    | integer   | not null, indexed, foreign key |
 
-## Tickets
+## `tickets`
 | Column name | Data Type | Details                      |
 |-------------|-----------|------------------------------|
 | `type`        | string    | not null                     |
@@ -77,7 +77,7 @@
 * `event_id` references `events`
 * index on [:event_id]
 
-## purchased_tickets 
+## `purchased_tickets`
 | Column name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
 | `event_id`    | integer   | not null, indexed, foreign key |
