@@ -1,3 +1,5 @@
+Event Master is an event creating and booking website clone from Eventbrite.
+
 ## 1. New account creation, login, and guest/demo login (2days)
 * Users can sign up, login, and logout
 * Users can use demo login to try out the site
