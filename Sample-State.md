@@ -1,18 +1,15 @@
 ```javascript
 {
   entities: {
-    users: {
-      2: {
+    user: {
         id: 2,
         username: "mena",
         email:'mena@mena.com',
-        hostEvents: [1, 3],
+        events: [{event1}, {event2}],
         collections:[1,2],
         imgUrl:
           "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
       },
-    },
-
     events: {
       1: {
         id: 1,
