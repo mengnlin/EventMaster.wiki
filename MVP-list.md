@@ -1,7 +1,7 @@
 Event Master is an event creating and booking website clone from Eventbrite.
 
 ## 1. New account creation, login, and guest/demo login (2days)
-* Users can sign up, login, and logout
+* Users can sign up, log in, and logout
 * Users can use demo login to try out the site
 * BONUS: Users can upload a profile photo (AWS)
 * BONUS: Users can see their past tickets
@@ -18,11 +18,9 @@ Event Master is an event creating and booking website clone from Eventbrite.
 * Users can see their purchased tickets
 * Users can't purchase expired tickets
 ## 5. collections (2 days)
-* Logged in users can create collections 
-* Logged in users can add their event to different collections
-* Logged in users can see events in their specific collections
-* Logged in users can upload a photo for a collection (AWS)
+* Logged in users can like events
+* Logged in users can see events in their likes
 * Logged in users can see a specific event through a collection
-* Logged in users can edit and delete their collections
+* Logged in users can delete their collections
 
 ## 7. Production README (0.5 days)
